@@ -1,0 +1,10 @@
+{
+    "fit": {
+        "n_bins": 230
+    },
+    "model": {
+        "n_neighbors": 30,
+        "p": 1,
+        "weights": "distance"
+    }
+}
